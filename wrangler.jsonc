@@ -1,0 +1,9 @@
+// Tells Cloudflare to publish the built site in dist/ as static files.
+// Without this file, `npx wrangler deploy` tries to set the project up on its own, and that broke deploys in December 2026.
+{
+  "name": "monday-morning-catholic",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist"
+  }
+}
